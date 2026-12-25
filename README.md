@@ -6,12 +6,18 @@ Open source skills and tools shared by Codex, Claude Code, and Antigravity.
 
 Skills are stored under `skills/<name>/SKILL.md`. On this PC, the three agents read the shared installation at `C:\Users\Henry\.agents\skills`.
 
-### Update the shared installation
+### Check for updates
 
-Run this from the repository folder in PowerShell:
+From the repository folder in PowerShell, fetch the latest GitHub version and compare it with the installed skills:
 
 ```powershell
 git pull
+.\check-skills.ps1
+```
+
+If the checker lists differences or missing files, install the repository versions:
+
+```powershell
 .\sync-skills.ps1
 ```
 
